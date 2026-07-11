@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=3v3 Pin=C1-10
+Removed Pin From Net: NetName=RST Pin=C1-13
+Removed Pin From Net: NetName=GND Pin=C1-15
+Removed Pin From Net: NetName=MOSI Pin=C1-20
+Removed Pin From Net: NetName=MISO Pin=C2-9
+Removed Pin From Net: NetName=SCK Pin=C2-10
+Removed Pin From Net: NetName=SDA Pin=C2-11
+Added Pin To Net: NetName=MOSI Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-6
+Added Pin To Net: NetName=RST Pin=C1-8
+Added Pin To Net: NetName=3v3 Pin=C1-11
+Added Pin To Net: NetName=SDA Pin=C2-10
+Added Pin To Net: NetName=SCK Pin=C2-11
+Added Pin To Net: NetName=MISO Pin=C2-13

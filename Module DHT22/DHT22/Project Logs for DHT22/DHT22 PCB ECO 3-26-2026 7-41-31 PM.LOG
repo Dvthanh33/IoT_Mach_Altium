@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=5V Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=5V Pin=DHT22-1
+Added Pin To Net: NetName=GND Pin=DHT22-4
+Added Pin To Net: NetName=5V Pin=R5-1
+Added Pin To Net: NetName=5V Pin=U1-8

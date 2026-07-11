@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GPIO17 Pin=J2-5
+Change Component Designator: OldDesignator= NewDesignator=DHT1
+Added Pin To Net: NetName=GPIO17 Pin=J2-16
+Added Member To Class: ClassName=DHT22 Member=Component DHT1 DHT22

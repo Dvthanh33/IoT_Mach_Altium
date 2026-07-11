@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MOSI Pin=C1-1
+Removed Pin From Net: NetName=GND Pin=C1-6
+Added Pin To Net: NetName=GND Pin=C1-15
+Added Pin To Net: NetName=MOSI Pin=C1-20

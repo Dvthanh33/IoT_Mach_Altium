@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=SDA Pin=C2-12
+Added Pin To Net: NetName=SDA Pin=C2-11

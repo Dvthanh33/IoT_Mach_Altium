@@ -1,0 +1,29 @@
+Added Component: Designator=JACK_DC(DC-IN)
+Added Component: Designator=JP7(JP 2x8 DT_ZZZ)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002686"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðôi Ð?c 2.54MM 2x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=JACK_DC-1
+Added Pin To Net: NetName=GND Pin=JACK_DC-2
+Added Pin To Net: NetName=GND Pin=JACK_DC-3
+Added Pin To Net: NetName=GPIO20 Pin=JP7-1
+Added Pin To Net: NetName=GPIO4 Pin=JP7-2
+Added Pin To Net: NetName=GPIO21 Pin=JP7-3
+Added Pin To Net: NetName=GPIO5 Pin=JP7-4
+Added Pin To Net: NetName=GPIO22 Pin=JP7-5
+Added Pin To Net: NetName=GPIO6 Pin=JP7-6
+Added Pin To Net: NetName=GPIO23 Pin=JP7-7
+Added Pin To Net: NetName=GPIO12 Pin=JP7-8
+Added Pin To Net: NetName=GPIO24 Pin=JP7-9
+Added Pin To Net: NetName=GPIO13 Pin=JP7-10
+Added Pin To Net: NetName=GPIO25 Pin=JP7-11
+Added Pin To Net: NetName=GPIO17 Pin=JP7-12
+Added Pin To Net: NetName=GPIO26 Pin=JP7-13
+Added Pin To Net: NetName=GPIO18 Pin=JP7-14
+Added Pin To Net: NetName=GPIO27 Pin=JP7-15
+Added Pin To Net: NetName=GPIO19 Pin=JP7-16
+Added Member To Class: ClassName=SCH Member=Component JACK_DC DC JACK
+Added Member To Class: ClassName=SCH Member=Component JP7 JP 2x8 2.54

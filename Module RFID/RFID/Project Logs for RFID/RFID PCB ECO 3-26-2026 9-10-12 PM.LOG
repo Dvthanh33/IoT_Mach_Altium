@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=SCK Pin=C2-9
+Removed Pin From Net: NetName=MISO Pin=C2-10
+Added Pin To Net: NetName=MISO Pin=C2-9
+Added Pin To Net: NetName=SCK Pin=C2-10

@@ -1,0 +1,22 @@
+Added Component: Designator=JACK_DC(DC-IN)
+Added Pin To Net: NetName=5V Pin=JACK_DC-1
+Added Pin To Net: NetName=GND Pin=JACK_DC-2
+Added Pin To Net: NetName=GND Pin=JACK_DC-3
+Add Pin To Net: Unknown Pin: Pin JP7-1
+Add Pin To Net: Unknown Pin: Pin JP7-2
+Add Pin To Net: Unknown Pin: Pin JP7-3
+Add Pin To Net: Unknown Pin: Pin JP7-4
+Add Pin To Net: Unknown Pin: Pin JP7-5
+Add Pin To Net: Unknown Pin: Pin JP7-6
+Add Pin To Net: Unknown Pin: Pin JP7-7
+Add Pin To Net: Unknown Pin: Pin JP7-8
+Add Pin To Net: Unknown Pin: Pin JP7-9
+Add Pin To Net: Unknown Pin: Pin JP7-10
+Add Pin To Net: Unknown Pin: Pin JP7-11
+Add Pin To Net: Unknown Pin: Pin JP7-12
+Add Pin To Net: Unknown Pin: Pin JP7-13
+Add Pin To Net: Unknown Pin: Pin JP7-14
+Add Pin To Net: Unknown Pin: Pin JP7-15
+Add Pin To Net: Unknown Pin: Pin JP7-16
+Added Member To Class: ClassName=SCH Member=Component JACK_DC DC JACK
+Add Class Member: Failed to add class member : Component JP7 JP 2x8 2.54

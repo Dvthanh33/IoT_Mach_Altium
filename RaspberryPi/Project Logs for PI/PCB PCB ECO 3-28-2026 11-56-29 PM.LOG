@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=GPIO11_SCK Pin=JP3-13
+Removed Pin From Net: NetName=GPIO17 Pin=JP3-14
+Removed Pin From Net: NetName=GPIO27 Pin=JP3-16
+Removed Pin From Net: NetName=GPIO23 Pin=JP3-17
+Removed Pin From Net: NetName=GPIO24 Pin=JP3-19
+Removed Pin From Net: NetName=3V3 Pin=JP3-20
+Added Pin To Net: NetName=GPIO11_SCK Pin=JP3-11
+Added Pin To Net: NetName=GPIO17 Pin=JP3-12
+Added Pin To Net: NetName=GPIO27 Pin=JP3-14
+Added Pin To Net: NetName=GPIO23 Pin=JP3-15
+Added Pin To Net: NetName=GPIO24 Pin=JP3-17
+Added Pin To Net: NetName=3V3 Pin=JP3-18

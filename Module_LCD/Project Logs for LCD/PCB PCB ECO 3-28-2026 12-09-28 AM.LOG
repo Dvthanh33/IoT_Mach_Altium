@@ -1,0 +1,20 @@
+Added Component: Designator=JP3(JP 1x16)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=JP3-1
+Added Pin To Net: NetName=VCC Pin=JP3-2
+Added Pin To Net: NetName=V0 Pin=JP3-3
+Added Pin To Net: NetName=RS Pin=JP3-4
+Added Pin To Net: NetName=RW Pin=JP3-5
+Added Pin To Net: NetName=CS Pin=JP3-6
+Added Pin To Net: NetName=DB4 Pin=JP3-11
+Added Pin To Net: NetName=DB5 Pin=JP3-12
+Added Pin To Net: NetName=DB6 Pin=JP3-13
+Added Pin To Net: NetName=DB7 Pin=JP3-14
+Added Pin To Net: NetName=A Pin=JP3-15
+Added Pin To Net: NetName=K Pin=JP3-16
+Added Member To Class: ClassName=SCH Member=Component JP3 JP 1x16 2.54

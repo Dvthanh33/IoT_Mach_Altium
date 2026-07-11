@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=DHT1 Old Footprint=DHT22 New Footprint=DHT22-SMD
+Added Member To Class: ClassName=DHT22 Member=Component  JP10
+Added Member To Class: ClassName=DHT22 Member=Component U1 ADS1115IDGSR
+Added Member To Class: ClassName=DHT22 Member=Component U2 LM35

@@ -1,0 +1,32 @@
+Added Component: Designator=JP3(JP 2x10 DT _ZZZ)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002686"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðôi Ð?c 2.54MM 2x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=JP4(JP 2x10 DT _ZZZ)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002686"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðôi Ð?c 2.54MM 2x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=JP3-4
+Added Pin To Net: NetName=GPIO11_SCK Pin=JP3-13
+Added Pin To Net: NetName=GPIO17 Pin=JP3-14
+Added Pin To Net: NetName=GPIO27 Pin=JP3-16
+Added Pin To Net: NetName=GPIO23 Pin=JP3-17
+Added Pin To Net: NetName=GPIO24 Pin=JP3-19
+Added Pin To Net: NetName=3V3 Pin=JP3-20
+Added Pin To Net: NetName=GPIO25 Pin=JP4-1
+Added Pin To Net: NetName=GPIO5 Pin=JP4-10
+Added Pin To Net: NetName=GPIO13 Pin=JP4-14
+Added Pin To Net: NetName=GPIO19 Pin=JP4-16
+Added Pin To Net: NetName=GPIO20 Pin=JP4-17
+Added Pin To Net: NetName=GPIO26 Pin=JP4-18
+Added Pin To Net: NetName=GPIO21 Pin=JP4-19
+Added Pin To Net: NetName=GPIO6\ Pin=JP4-12
+Added Net: Name=GPIO6\
+Added Member To Class: ClassName=SCH Member=Component JP3 JP 2x10 2.54
+Added Member To Class: ClassName=SCH Member=Component JP4 JP 2x10 2.54

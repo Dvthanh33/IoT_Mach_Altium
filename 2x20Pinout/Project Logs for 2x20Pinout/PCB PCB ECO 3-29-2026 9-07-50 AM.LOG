@@ -1,0 +1,81 @@
+Added Component: Designator=C1(JP10-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61302021821"; VariantName = "[No Variations]"
+Added Component: Designator=C2(JP10-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61302021821"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=1 Pin=C1-1
+Added Pin To Net: NetName=1 Pin=C2-1
+Added Net: Name=1
+Added Pin To Net: NetName=2 Pin=C1-2
+Added Pin To Net: NetName=2 Pin=C2-2
+Added Net: Name=2
+Added Pin To Net: NetName=3 Pin=C1-3
+Added Pin To Net: NetName=3 Pin=C2-3
+Added Net: Name=3
+Added Pin To Net: NetName=4 Pin=C1-4
+Added Pin To Net: NetName=4 Pin=C2-4
+Added Net: Name=4
+Added Pin To Net: NetName=5 Pin=C1-5
+Added Pin To Net: NetName=5 Pin=C2-5
+Added Net: Name=5
+Added Pin To Net: NetName=6 Pin=C1-6
+Added Pin To Net: NetName=6 Pin=C2-6
+Added Net: Name=6
+Added Pin To Net: NetName=7 Pin=C1-7
+Added Pin To Net: NetName=7 Pin=C2-7
+Added Net: Name=7
+Added Pin To Net: NetName=8 Pin=C1-8
+Added Pin To Net: NetName=8 Pin=C2-8
+Added Net: Name=8
+Added Pin To Net: NetName=9 Pin=C1-9
+Added Pin To Net: NetName=9 Pin=C2-9
+Added Net: Name=9
+Added Pin To Net: NetName=10 Pin=C1-10
+Added Pin To Net: NetName=10 Pin=C2-10
+Added Net: Name=10
+Added Pin To Net: NetName=11 Pin=C1-11
+Added Pin To Net: NetName=11 Pin=C2-11
+Added Net: Name=11
+Added Pin To Net: NetName=12 Pin=C1-12
+Added Pin To Net: NetName=12 Pin=C2-12
+Added Net: Name=12
+Added Pin To Net: NetName=13 Pin=C1-13
+Added Pin To Net: NetName=13 Pin=C2-13
+Added Net: Name=13
+Added Pin To Net: NetName=14 Pin=C1-14
+Added Pin To Net: NetName=14 Pin=C2-14
+Added Net: Name=14
+Added Pin To Net: NetName=15 Pin=C1-15
+Added Pin To Net: NetName=15 Pin=C2-15
+Added Net: Name=15
+Added Pin To Net: NetName=16 Pin=C1-16
+Added Pin To Net: NetName=16 Pin=C2-16
+Added Net: Name=16
+Added Pin To Net: NetName=17 Pin=C1-17
+Added Pin To Net: NetName=17 Pin=C2-17
+Added Net: Name=17
+Added Pin To Net: NetName=18 Pin=C1-18
+Added Pin To Net: NetName=18 Pin=C2-18
+Added Net: Name=18
+Added Pin To Net: NetName=19 Pin=C1-19
+Added Pin To Net: NetName=19 Pin=C2-19
+Added Net: Name=19
+Added Pin To Net: NetName=20 Pin=C1-20
+Added Pin To Net: NetName=20 Pin=C2-20
+Added Net: Name=20
+Added Class: Name=SCH

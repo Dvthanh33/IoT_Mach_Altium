@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=MOSI Pin=P1-1
+Removed Pin From Net: NetName=GND Pin=P1-11
+Removed Pin From Net: NetName=3v3 Pin=P1-19
+Removed Pin From Net: NetName=SCK Pin=P2-17
+Removed Pin From Net: NetName=SDA Pin=P2-18
+Removed Pin From Net: NetName=MISO Pin=P2-19
+Change Component Designator: OldDesignator= NewDesignator=M1
+Added Component: Designator=C1(JP10-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61302021821"; VariantName = "[No Variations]"
+Added Component: Designator=C2(JP10-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61302021821"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=MOSI Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-6
+Added Pin To Net: NetName=3v3 Pin=C1-10
+Added Pin To Net: NetName=SCK Pin=C2-9
+Added Pin To Net: NetName=MISO Pin=C2-10
+Added Pin To Net: NetName=SDA Pin=C2-12
+Added Pin To Net: NetName=RST Pin=C1-8
+Added Pin To Net: NetName=RST Pin=M1-7
+Added Net: Name=RST
+Added Member To Class: ClassName=RFID Member=Component C1 JP10x2
+Added Member To Class: ClassName=RFID Member=Component C2 JP10x2
+Added Member To Class: ClassName=RFID Member=Component M1 RFID-RC522

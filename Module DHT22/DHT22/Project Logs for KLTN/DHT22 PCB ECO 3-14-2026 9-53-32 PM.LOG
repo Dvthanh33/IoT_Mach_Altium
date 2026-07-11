@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=ALRT Pin=J1-4
+Added Pin To Net: NetName=GND Pin=J1-10
+Added Pin To Net: NetName=5V Pin=J1-12
+Added Pin To Net: NetName=GPIO3-SCL Pin=J1-14
+Added Pin To Net: NetName=GPIO2-SDA Pin=J1-16
+Added Pin To Net: NetName=AI3 Pin=J2-12
+Added Pin To Net: NetName=AI1 Pin=J2-16
+Added Member To Class: ClassName=DHT22 Member=Component  JP10
